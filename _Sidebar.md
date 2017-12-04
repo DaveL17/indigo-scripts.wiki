@@ -1,5 +1,4 @@
 [home](https://github.com/DaveL17/indigo-scripts/wiki)  
-[animated gif](https://github.com/DaveL17/indigo-scripts/wiki/animated_gif)  
 [battery charting](https://github.com/DaveL17/indigo-scripts/wiki/battery_charting)  
 [bug reports](https://github.com/DaveL17/indigo-scripts/wiki/features_and_bugs)  
 [download](https://github.com/DaveL17/indigo-scripts/releases)  
@@ -8,7 +7,6 @@
 [faqs](https://github.com/DaveL17/indigo-scripts/wiki/frequently_asked_questions)  
 [installation](https://github.com/DaveL17/indigo-scripts/wiki/installation)  
 [requirements](https://github.com/DaveL17/indigo-scripts/wiki/requirements)  
-[scripting](https://github.com/DaveL17/indigo-scripts/wiki/scripting)  
 [target humidity](https://github.com/DaveL17/indigo-scripts/wiki/target_humidity)  
 [testimonials](https://github.com/DaveL17/indigo-scripts/wiki/testimonials)  
 [tutorials](https://github.com/DaveL17/indigo-scripts/wiki/tutorials)  
