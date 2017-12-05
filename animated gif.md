@@ -36,21 +36,21 @@ device states, variable values, etc. The sources must be strings,
 ints or floats (there may be other things that work, but these
 three types have been tested to work.) This sample text:
 
-'''python
+```python
 text_list = ["Upstairs Thermostat: 70°", 
              "Downstairs Thermostat: 68°", 
              "Outside Temperature: 68°", 
              "Up Time: 7 days, 12:38 [20:45]", 
              1.23]
-'''
+```
 
   Would look something like:  
 
-'''python
+```python
 text_list = [indigo.devices[123456].states["temp"], 
              indigo.variables[123456].value, 
              "Foo"]
-'''
+```
 
 - *output command parameters*
   - delay *300*  
