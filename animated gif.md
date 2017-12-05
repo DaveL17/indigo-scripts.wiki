@@ -1,6 +1,7 @@
 The animated gif script is used to generate a graphic that will
-display rotating text image. The script accomplishes this by starting with a base image that looks
-like this (although you can use effectively any image you like):
+display rotating text image. The script accomplishes this by 
+starting with a base image that looks something like this 
+(you can use effectively any image you like):
 
 ![Blank Bar Graphic](img/img_bar.png)
 
@@ -18,16 +19,16 @@ each frame.
 ![Animated Bar Graphic](img/img_bar_animation.gif)
 
 #### Using the Script
-The script is constructed as an example and will need to be 
+The script as presented is an example and will need to be 
 updated for your particular needs.  There are lots of ways that
 you can customize it, but these few things are of particular
 importance:
 
 - *working folder*  
-`work_fldr = "/Library/Application\ Support/Perceptive\ Automation/Indigo\ 7/IndigoWebServer/images/controls/static/"`
   The script default is the static image folder for Indigo 7. You
 should be able to use this out of the box or change it to any
-folder that Indigo can see.
+folder that Indigo can see.  
+`work_fldr = "/Library/Application\ Support/Perceptive\ Automation/Indigo\ 7/IndigoWebServer/images/controls/static/"`
 
 - *text list*  
   This is the most important bit. Change this list to include the
@@ -44,7 +45,7 @@ text_list = ["Upstairs Thermostat: 70°",
              1.23]
 ```
 
-  Would look something like:  
+Would look something like:  
 
 ```python
 text_list = [indigo.devices[123456].states["temp"], 
@@ -56,7 +57,7 @@ text_list = [indigo.devices[123456].states["temp"],
   - delay *300*  
     a positive value in hundreths of a second.
   - size *200x27*  
-    the size of the base image
+    the size of the base image (horizontal, vertical)
   - font *arial*  
     the font used for the text
   - fill *black*  
@@ -65,4 +66,4 @@ text_list = [indigo.devices[123456].states["temp"],
     the size of the text
   - annotate *+10+17*  
     annotate adds the text, and the position of the text is 
-    controlled by +horizontal+vertical
+    controlled by (horizontal, vertical)
