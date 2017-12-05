@@ -1,3 +1,4 @@
+[animated gif](https://github.com/DaveL17/indigo-scripts/animated_gif)  
 [home](https://github.com/DaveL17/indigo-scripts/wiki)  
 [battery charting](https://github.com/DaveL17/indigo-scripts/wiki/battery_charting)  
 [bug reports](https://github.com/DaveL17/indigo-scripts/wiki/features_and_bugs)  
