@@ -17,7 +17,7 @@ updated to reflect the change the next time it's called.
 #### Customizations  
 You can easily update the script to change its look and feel by 
 adjusting the values of the display parameters.  The parameters 
-should be easy to spot (they're near the top of the code)and 
+should be easy to spot (they're near the top of the code) and 
 should be at least somewhat self-explanatory.
 
 - *Cautions*  
@@ -28,7 +28,7 @@ level is getting low. The second caution level is meant to be an
 alert that the battery will soon need to be replaced. The defaults
 for these levels are 10 percent and 5 percent, but you can change
 them to any value between 1-100 (a level of zero wont' be 
-charted.)  There are also colors associated with the caution 
+charted.) There are also colors associated with the caution 
 levels. The defaults are yellow for caution and red for critical.
  
 - *Colors*  
