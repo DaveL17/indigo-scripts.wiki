@@ -70,7 +70,7 @@ which parameter is to blame.
 
 #### Usage
 It's probably overkill to update the image more than once per day.
-Battery levels just don't change that frquently. It is recommended 
+Battery levels just don't change that frequently. It is recommended 
 to create a daily schedule (or add it to an existing daily 
 schedule) and run the script as an Execute Action  (Script and 
 File Action).

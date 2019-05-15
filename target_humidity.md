@@ -68,7 +68,7 @@ the following line to match the variable ID of your target humidity
 variable.
 
 ```python
-target_numidity_var_id = 187913970
+target_humidity_var_id = 187913970
 ``` 
 
 ***Tying it all together***  

@@ -43,6 +43,7 @@ text_list = ["Upstairs Thermostat: 70°",
              "Outside Temperature: 68°", 
              "Up Time: 7 days, 12:38 [20:45]", 
              1.23]
+             
 ```
 
 Would look something like:  
@@ -51,11 +52,12 @@ Would look something like:
 text_list = [indigo.devices[123456].states["temp"], 
              indigo.variables[123456].value, 
              "Foo"]
+             
 ```
 
 - *output command parameters*
   - delay *300*  
-    a positive value in hundreths of a second.
+    a positive value in hundredths of a second.
   - size *200x27*  
     the size of the base image (horizontal, vertical)
   - font *arial*  
