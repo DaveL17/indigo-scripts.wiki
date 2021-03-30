@@ -1,5 +1,3 @@
-## 3D Temperature Map Scripts
-
 There are two scripts (sample images are at the bottom of this page:
 1. [3d_map.py](https://github.com/DaveL17/indigo-scripts/blob/master/3D_map.py) 
   where rooms are represented by cubic rectangles, allowing a more
