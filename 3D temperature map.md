@@ -6,43 +6,47 @@ There are two scripts (sample images are at the bottom of this page):
   where rooms are represented by flat rectangles, allowing each level to be 
   more easily distinguished from others.
    
-In order to adapt either script to an Indigo environment will require a bit 
-of revision.
+Adapting either script to an Indigo environment will require a bit of revision.
 
 #### Important
-The script requires a few additional libraries to work. The script requires 
-Python 3 and some form of graphic back-end (I use ffmpeg). Because Indigo 
-does not presently support Python 3, it will be necessary to invoke the 
-script using some other means than a typical Indigo Python script. Accomplishing
+The scripts require a few additional libraries to work. The scripts require 
+Python 3 and some form of video back-end (I use ffmpeg). Because Indigo 
+does not presently support Python 3, it is necessary to invoke the 
+scripts using some means other than a typical Python script. Accomplishing
 this is beyond the scope of this wiki. 
 
 #### Providing data from Indigo to the script
-This can be done in a variety of ways. I have included a reference to 
-`sys.argv()`. This allows the needed data to be passed to the script via 
-a command line parameter.
+Getting data from Indigo to the scripts can be done in a variety of ways. I 
+have included a reference to `sys.argv()`. This allows the needed data to be 
+passed to the scripts via a command line parameter. The complete code needed to 
+use `sys.argv()` is *not* included in the scripts.
 
 #### Color Map
-The script is set up to use the 'bwr' color map.  This map colors the plot using 
-a range of colors traversing from blue through white to red. There are *many* 
-other color maps supported by Matplotlib, and a link is provided to a list of 
-the standard maps. It is also possible to create custom maps; however, that is 
-beyond the scope of this wiki. The range of values that designate the boundaries 
-of this map are within the `Normalize(vmin=50, vmax=80)` call. Using 'bwr' as 
-an example, any value of 50 or lower would be colored blue and any value of 80 
-or greater would be colored red. For another category of data -- for example, 
-huidity -- a map from white to blue could be used.
+The scripts are set up to use Matplotlib's 'bwr' color map. This map colors 
+the plot using a range of colors traversing from blue through white to red. 
+[Matplotlib supports *many* other color maps.](https://matplotlib.org/stable/gallery/color/colormap_reference.html)
+The range of values that designate the boundaries of the color map are set by the 
+`Normalize(vmin, vmax)` call. Using 'bwr' as an example, any value of 
+`vmin` or lower would be colored blue and any value of `vmax` or greater would be 
+colored red. For another category of data -- humidity, for example -- a map 
+from white to blue might be used. It is also possible to create custom maps; 
+however, that is beyond the scope of this wiki. 
 
 #### Occupancy
 A sample bit of code shows one way that occupancy could be reflected within 
 plotted image. This creates a point within the image at the designated 
-coordinates.
+coordinates. This is optional.
+
+#### Images
+The scripts are written to display the resulting image within the standard 
+Matplotlib image viewer.  
 
 #### Animation
 Another sample bit of code shows how to save the image as an animated plot and 
 how to save it to disk.  As mentioned above, this code requires some additional 
-libraries in order to function.
+libraries in order to function. This is also optional
 
-#### Options
+#### Variations
 Although developed to display temperature variations, the script could easily 
 be adapted to display humidity, illumination, motion, etc.
 
