@@ -1,4 +1,3 @@
-![3D Temperature Map](img/Figure_1a.png)
 
 There are two scripts:
 1. 3d_map.py - where rooms are represented by cubic rectangles, allowing a more
@@ -46,6 +45,11 @@ libraries in order to function.
 Although developed to display temperature variations, the script could easily 
 be adapted to display humidity, illumination, motion, etc.
 
-![3D Temperature Map](img/Figure_1b.png)  
-[3D Temperature Map Animation](img/anim_20_600_60fps.mp4)  
-[3D Temperature Map Planar Animation](img/anim_24_1500_60fps_planar.mp4)
+##### 3D Temperature Map
+![3D Temperature Map](img/Figure_1a.png)  
+##### 3D Planar Temperature Map 
+![3D Temperature Map Planar](img/Figure_1b.png)  
+
+#### Downloads
+[3D Temperature Map Animation (300 Kb)](img/anim_20_600_60fps.mp4)  
+[3D Temperature Map Planar Animation (3 Mb)](img/anim_24_1500_60fps_planar.mp4)
