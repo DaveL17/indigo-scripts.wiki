@@ -39,7 +39,8 @@ coordinates. This is optional.
 
 #### Images
 The scripts are written to display the resulting image within the standard 
-Matplotlib image viewer.  
+Matplotlib image viewer using the `plt.show()` call. Saving the images to disk 
+uses the `plt.savefig()` call.
 
 #### Animation
 Another sample bit of code shows how to save the image as an animated plot and 
