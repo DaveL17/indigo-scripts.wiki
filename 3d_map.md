@@ -1,8 +1,8 @@
 
 There are two scripts:
-1. 3d_map.py - where rooms are represented by cubic rectangles, allowing a more
+1. [3d_map.py](/3D_map.py) - where rooms are represented by cubic rectangles, allowing a more
    3 dimensional view of the home.
-1. 3d_map_planar.py - where rooms are represented by flat rectangles, allowing 
+1. [3d_map_planar.py](/3D_map_planar.py) - where rooms are represented by flat rectangles, allowing 
    each level to be more easily distinguished from others.
    
 In order to adapt either script to an Indigo environment will require a bit 
