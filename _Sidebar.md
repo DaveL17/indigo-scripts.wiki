@@ -1,4 +1,5 @@
 [home](https://github.com/DaveL17/indigo-scripts/wiki)  
+[3D Temperature Map](https://github.com/DaveL17/indigo-scripts/wiki/3d_map)  
 [animated gif](https://github.com/DaveL17/indigo-scripts/wiki/animated_gif)  
 [battery charting](https://github.com/DaveL17/indigo-scripts/wiki/battery_charting)  
 [bug reports](https://github.com/DaveL17/indigo-scripts/wiki/features_and_bugs)  
