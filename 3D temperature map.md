@@ -21,6 +21,30 @@ have included a reference to `sys.argv()`. This allows the needed data to be
 passed to the scripts via a command line parameter. The complete code needed to 
 use `sys.argv()` is *not* included in the scripts.
 
+#### Structure Map
+This is perhaps the most complicated part of the scripts to explain. Each room 
+is represented using coordinates to describe the room in the 3D plane. Using the 
+image below, the coordinate (0, 0, 0) is located in the lower left corner of the 
+image. That is the "origin" and only the first of four needed coordinates.
+The second represents the distance along the X axis. The third represents the 
+distance along the Y axis. The fourth (and last) represents the distance along 
+the Z axis. The script takes care of filling out the rest of the polygon.
+
+![Cube Image](img/Figure_cube.png)
+
+```
+[
+(0, 0, 0),
+(30, 0, 0),
+(0, 30, 0),
+(0, 0, 30)
+]
+```
+
+The planar plot uses slightly different coordinates because it only needs to 
+reflect the image in the "2D" space. Also, the planar script represents the 
+different levels of the house as 1, 2, 3, and 4.
+
 #### Color Map
 The scripts are set up to use Matplotlib's 'bwr' color map. This map colors 
 the plot using a range of colors traversing from blue through white to red. 
@@ -45,7 +69,7 @@ uses the `plt.savefig()` call.
 #### Animation
 Another sample bit of code shows how to save the image as an animated plot and 
 how to save it to disk.  As mentioned above, this code requires some additional 
-libraries in order to function. This is also optional
+libraries in order to function. This is also optional.
 
 #### Variations
 Although developed to display temperature variations, the script could easily 
