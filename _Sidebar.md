@@ -2,6 +2,7 @@
 [3D Temperature Map](https://github.com/DaveL17/indigo-scripts/wiki/3D_temperature_map)  
 [animated gif](https://github.com/DaveL17/indigo-scripts/wiki/animated_gif)  
 [battery charting](https://github.com/DaveL17/indigo-scripts/wiki/battery_charting)  
+[battery low notify](https://github.com/DaveL17/indigo-scripts/wiki/battery_low_notify)  
 [bug reports](https://github.com/DaveL17/indigo-scripts/wiki/features_and_bugs)  
 [download](https://github.com/DaveL17/indigo-scripts/releases)  
 [feature requests](https://github.com/DaveL17/indigo-scripts/wiki/features_and_bugs)  
