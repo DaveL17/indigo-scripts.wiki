@@ -15,7 +15,7 @@ battery-powered device from your network, the graphic will be updated to reflect
 You can easily update the script to change its look and feel by adjusting the values of the display parameters.  The 
 parameters should be easy to spot (they're near the top of the code) and should be at least somewhat self-explanatory.
 
-> [!CAUTION]
+> [!NOTE]
 > There are two caution levels that can be configured that will change the bars for devices that meet the caution 
 > criteria. The first caution level is meant to be just that--a caution. The battery level is getting low. The second 
 > caution level is meant to be an alert that the battery will soon need to be replaced. The defaults for these levels 
