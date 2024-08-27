@@ -8,6 +8,7 @@
 [feature requests](https://github.com/DaveL17/indigo-scripts/wiki/features_and_bugs)  
 [forum](http://forums.indigodomo.com/viewforum.php?f=202)  
 [faqs](https://github.com/DaveL17/indigo-scripts/wiki/frequently_asked_questions)  
+[iCalendar](https://github.com/DaveL17/indigo-scripts/wiki/iCalendar)  
 [installation](https://github.com/DaveL17/indigo-scripts/wiki/installation)  
 [requirements](https://github.com/DaveL17/indigo-scripts/wiki/requirements)  
 [target humidity](https://github.com/DaveL17/indigo-scripts/wiki/target_humidity)  
