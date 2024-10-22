@@ -6,14 +6,14 @@ The script relies on a formula derived from a published target
 humidity table from Trane:
 
 | Outdoor Temp (°F) | Indoor Humidity |
-|:----:|:---:|
-| +40° | 45% |
-| +30° | 40% |
-| +20° | 35% |
-| +10° | 30% |
-|   0° | 25% |
-| -10° | 20% |
-| -20° | 15% |
+|:-----------------:|:---------------:|
+|       +40°        |       45%       |
+|       +30°        |       40%       |
+|       +20°        |       35%       |
+|       +10°        |       30%       |
+|        0°         |       25%       |
+|       -10°        |       20%       |
+|       -20°        |       15%       |
 
 If the current outside temperature is 45°F or higher, the target
 humidity level will be set to 45%. Similarly, if the outside 
