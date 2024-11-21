@@ -7,7 +7,7 @@
 [download](https://github.com/DaveL17/indigo-scripts/releases)  
 [feature requests](https://github.com/DaveL17/indigo-scripts/wiki/features_and_bugs)  
 [forum](http://forums.indigodomo.com/viewforum.php?f=202)  
-[faqs](https://github.com/DaveL17/indigo-scripts/wiki/frequently_asked_questions)  
+[faqs](https://github.com/DaveL17/indigo-scripts/wiki/faqs)  
 [iCalendar](https://github.com/DaveL17/indigo-scripts/wiki/iCalendar)  
 [installation](https://github.com/DaveL17/indigo-scripts/wiki/installation)  
 [requirements](https://github.com/DaveL17/indigo-scripts/wiki/requirements)  
