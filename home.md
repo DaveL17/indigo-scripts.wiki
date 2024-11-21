@@ -1,4 +1,4 @@
-### Miscellaneous scripts for Indigo Home Control Server
+### Miscellaneous scripts for the Indigo Smart Home Software Platform.
 
 To use a script, click on the code link above and then the script that you want to use. Block and copy and paste it 
 into your editor of choice or into an Indigo script window.
