@@ -52,4 +52,4 @@ There are three titles for the graphic--a chart title and  titles for the axes.
 #### Usage
 It's probably overkill to update the image more than once per day. Battery levels just don't change that frequently. It 
 is recommended to create a daily schedule (or add it to an existing daily  schedule) and run the script as an Execute 
-Action  (Script and File Action).
+Action (Script and File Action).

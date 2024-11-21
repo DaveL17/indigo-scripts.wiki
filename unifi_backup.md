@@ -1,6 +1,6 @@
 ### A Script to Back up Unifi Controller Backup Files to a Local Folder
 
-The Unifi controller has the capability of performing configuration backups automatically and -- depending on the 
+The Unifi controller is capable of performing configuration backups automatically and -- depending on the 
 user's configuration -- stores those files locally. If the controller becomes unresponsive or the local storage becomes 
 unreadable, those backups may be lost -- making recovery difficult or impossible. The purpose of this script is to make 
 an additional copy of the backup files in another location to provide additional resiliency.
