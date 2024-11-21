@@ -9,7 +9,8 @@ This approach has been tested against `macOS 15.1.1` and a Unifi Cloud Key Gen 1
 Your environment might be different and these steps might need to be modified. **Running the script from within a 
 virtual environment is not recommended.**
 
-***By using this script, you agree that you're using it at your own risk.***  
+> [!Warning]
+> By using this script, you agree that you're using it at your own risk.  
 
 #### Setting Up the Environment
 To make the script run as autonomously as possible, you need to create key-based authentication credentials so that the 
