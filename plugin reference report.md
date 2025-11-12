@@ -88,4 +88,5 @@ The description `built-in control` refers to a native Indigo control that causes
 plugin id. For example, `Client Action -> Popup UI Controls` or `Server Action -> Device Action -> Light/Appliance Controls -> Turn On` 
 
 #### Embedded Script
-The description `embedded script` indicates that the plugin id is referenced in an embedded script called by the object type.
+The description `embedded script` indicates that the plugin id is referenced in an embedded script called by the object 
+type.
