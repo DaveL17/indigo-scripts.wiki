@@ -51,21 +51,37 @@ Indigo Object Type
 ```
 
 #### Action Groups
+This category lists all Action Groups that reference the plugin. It includes Actions that fire plugin actions as well as 
+Actions that reference the plugin's ID in an embedded script.
 
 #### Control Pages
-The Control Page output lists the control Z-Order number to help identify which control on the page references the 
-plugin id. It can also include references to built-in controls or embedded scripts.
+This category lists all Control Page controls that reference plugin resources directly (like turning a plugin device on 
+or off), controls that use built-in controls to manage a plugin resource directly (like Client Action -> Popup UI Controls), 
+or Server actions that access plugin actions (like Server Action -> [Plugin Action]) including Server Actions that execute 
+embedded scripts. The Control Page output lists the control Z-Order number to help identify which control on the page 
+references the plugin id (where appropriate).
 
 #### Devices
+This category lists all Indigo devices that are "owned" by the plugin.
 
 #### Schedules
+This category lists all Schedules that reference the plugin's resources. It includes Actions that fire plugin actions 
+as well as Actions that reference the plugin's ID in an embedded script. It includes any conditions that reference a 
+plugin ID in the `If Python script returns True` field. It also includes Actions that fire plugin actions that fire
+plugin actions as well as Actions that reference the plugin's ID in an embedded script.
 
 #### Triggers
+This category lists all Triggers "owned" by the plugin. It includes any conditions that reference a plugin ID in the 
+`If Python script returns True` field.
 
 #### Trigger Actions
+This
 
 #### Variables
 The report is unable to identify Indigo variables that are updated by a plugin-owned object at this time.
+
+#### Linked Scripts
+The report is unable to identify plugin resource references in linked scripts.
 
 #### Built-in Control
 The description `built-in control` refers to a native Indigo control that causes something to happen that references the
