@@ -75,7 +75,7 @@ This category lists all Triggers "owned" by the plugin. It includes any conditio
 `If Python script returns True` field.
 
 #### Trigger Actions
-This
+This category lists all Indigo Triggers that are "owned" by the plugin.
 
 #### Variables
 The report is unable to identify Indigo variables that are updated by a plugin-owned object at this time.
