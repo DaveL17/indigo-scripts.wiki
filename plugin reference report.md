@@ -88,4 +88,10 @@ The description `built-in control` refers to a native Indigo control that causes
 plugin id. For example, `Client Action -> Popup UI Controls` or `Server Action -> Device Action -> Light/Appliance Controls -> Turn On` 
 
 #### Embedded Script
-The description `embedded script` indicates that the plugin id is referenced in an embedded script called by the object type.
+The description `embedded script` indicates that the plugin id is referenced in an embedded script called by the object 
+type.
+
+#### Plugin Not Installed
+The report may find a plugin ID that's related to a plugin that's no longer installed on your server. It will be listed 
+as "Plugin Not Installed" followed by the plugin ID. This may be an indication of references that you can get rid of or 
+that the plugin has been removed, or moved to a place that Indigo can no longer see.
