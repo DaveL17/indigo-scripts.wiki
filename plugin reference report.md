@@ -52,8 +52,11 @@ Indigo Object Type
 
 #### Options
 You can adjust where the report will be sent by changing the following three variables.
-* <kbd>_print_to_event_log</kbd> If `True`, the report will be printed to the Indigo Events log.
-* <kbd>_print_to_file</kbd> If `True`, the report will be saved to a file. The file will be written to `_path_to_print`.
+* <kbd>_print_to_event_log</kbd> If `True`, the report will be printed to the Indigo Events log. If `False`, a short log 
+message will be displayed to provide confirmation that the report was generated successfully.
+* <kbd>_print_to_file</kbd> If `True`, the report will be saved to a file. The file will be written to `_path_to_print`. 
+The filename will include the date and time, ensuring that saved reports are not overwritten. For example, 
+`plugin_reference_report_2025-11-15_05-32-21.txt`.  
 * <kbd>_path_to_print</kbd> The target path for file output. The value in the example below will save the report to the 
 logs folder of the current Indigo install.
 
