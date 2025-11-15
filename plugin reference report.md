@@ -53,7 +53,7 @@ Indigo Object Type
 #### Options
 ```python
 # Adjust these variables to direct how the report will be output.
-_print_to_event_log = False
+_print_to_event_log = True
 _print_to_file = False
 _path_to_print = indigo.server.getInstallFolderPath() + "/logs/"
 ```
