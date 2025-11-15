@@ -51,8 +51,13 @@ Indigo Object Type
 ```
 
 #### Options
+You can adjust where the report will be sent by changing the following three variables.
+* <kbd>_print_to_event_log</kbd> If `True`, the report will be printed to the Indigo Events log.
+* <kbd>_print_to_file</kbd> If `True`, the report will be saved to a file. The file will be written to `_path_to_print`.
+* <kbd>_path_to_print</kbd> The target path for file output. The value in the exmaple below will save the report to the 
+logs folder of the current Indigo install.
+
 ```python
-# Adjust these variables to direct how the report will be output.
 _print_to_event_log = True
 _print_to_file = False
 _path_to_print = indigo.server.getInstallFolderPath() + "/logs/"
