@@ -50,6 +50,14 @@ Indigo Object Type
     Indigo object instance name | Indigo object ID number | additional description (if appropriate)
 ```
 
+#### Options
+```python
+# Adjust these variables to direct how the report will be output.
+_print_to_event_log = False
+_print_to_file = False
+_path_to_print = indigo.server.getInstallFolderPath() + "/logs/"
+```
+
 #### Action Groups
 This category lists all Action Groups that reference the plugin. It includes Actions that fire plugin actions as well as 
 Actions that reference the plugin's ID in an embedded script.
