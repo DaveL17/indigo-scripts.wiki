@@ -10,7 +10,7 @@ Plugin Number One [com.someName.myPlugin]
 Action Groups
     None
 Control Pages
-	Unit Test - Control Page  | 37036932 | Control Z-4
+    Unit Test - Control Page  | 37036932 | Control Z-4
 Devices
     None
 Schedules
@@ -26,14 +26,14 @@ Action Groups
     None
 Control Pages
     embedded script test | 113479333 | embedded script
-	Unit Test - Control Page  | 37036932 | built-in control
+    Unit Test - Control Page  | 37036932 | built-in control
 Devices
-	Custom Formula Numeric (Temperature)  | 1622579693
-	Custom Formula String (Humidity)  | 15875701
-	Custom Formula String (Temperature)  | 300881267
-	Custom Linear Scale Adapter (Temperature)  | 1117235347
-	Predefined Scale (Length)  | 1531657665
-	Predefined Scale (Temperature)  | 178492169
+    Custom Formula Numeric (Temperature)  | 1622579693
+    Custom Formula String (Humidity)  | 15875701
+    Custom Formula String (Temperature)  | 300881267
+    Custom Linear Scale Adapter (Temperature)  | 1117235347
+    Predefined Scale (Length)  | 1531657665
+    Predefined Scale (Temperature)  | 178492169
 Schedules
     None
 Triggers
@@ -54,7 +54,7 @@ Indigo Object Type
 You can adjust where the report will be sent by changing the following three variables.
 * <kbd>_print_to_event_log</kbd> If `True`, the report will be printed to the Indigo Events log.
 * <kbd>_print_to_file</kbd> If `True`, the report will be saved to a file. The file will be written to `_path_to_print`.
-* <kbd>_path_to_print</kbd> The target path for file output. The value in the exmaple below will save the report to the 
+* <kbd>_path_to_print</kbd> The target path for file output. The value in the example below will save the report to the 
 logs folder of the current Indigo install.
 
 ```python
