@@ -10,6 +10,7 @@
 [faqs](https://github.com/DaveL17/indigo-scripts/wiki/faqs)  
 [iCalendar](https://github.com/DaveL17/indigo-scripts/wiki/iCalendar)  
 [installation](https://github.com/DaveL17/indigo-scripts/wiki/installation)  
+[plugin reference report](https://github.com/DaveL17/indigo-scripts/wiki/plugin_reference_report)  
 [requirements](https://github.com/DaveL17/indigo-scripts/wiki/requirements)  
 [target humidity](https://github.com/DaveL17/indigo-scripts/wiki/target_humidity)  
 [testimonials](https://github.com/DaveL17/indigo-scripts/wiki/testimonials)  
