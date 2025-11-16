@@ -66,6 +66,7 @@ _print_to_file = False
 _path_to_print = indigo.server.getInstallFolderPath() + "/logs/"
 ```
 
+### Categories
 #### Action Groups
 This category lists all Action Groups that reference the plugin. It includes Actions that fire plugin actions as well as 
 Actions that reference the plugin's ID in an embedded script.
@@ -93,12 +94,7 @@ This category lists all Triggers "owned" by the plugin. It includes any conditio
 #### Trigger Actions
 This category lists all Indigo Triggers that are "owned" by the plugin.
 
-#### Variables
-The report is unable to identify Indigo variables that are updated by a plugin-owned object at this time.
-
-#### Linked Scripts
-The report is unable to identify plugin resource references in linked scripts.
-
+### Descriptions
 #### Built-in Control
 The description `built-in control` refers to a native Indigo control that causes something to happen that references the
 plugin id. For example, `Client Action -> Popup UI Controls` or `Server Action -> Device Action -> Light/Appliance Controls -> Turn On` 
@@ -107,7 +103,20 @@ plugin id. For example, `Client Action -> Popup UI Controls` or `Server Action -
 The description `embedded script` indicates that the plugin id is referenced in an embedded script called by the object 
 type.
 
+#### Reference Count
+In some cases an Indigo object will reference the same plugin object multiple times. For example, an Action Group might 
+have multiple actions that use similar plugin resources. In instances where there is no meaningful way to distinguish 
+them, the report will show the number of references like this: `My Indigo Action Group | 25278541 | 3 references`.
+
 #### Plugin Not Installed
 The report may find a plugin ID that's related to a plugin that's no longer installed on your server. It will be listed 
 as "Plugin Not Installed" followed by the plugin ID. This may be an indication of references that you can get rid of or 
 that the plugin has been removed, or moved to a place that Indigo can no longer see.
+
+### Limitations
+#### Variables
+The report is unable to identify Indigo variables that are updated by a plugin-owned object at this time.
+
+#### Linked Scripts
+The report is unable to identify plugin resource references in linked scripts.
+
