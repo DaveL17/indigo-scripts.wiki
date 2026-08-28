@@ -25,8 +25,8 @@ Plugin Number Two [com.someOtherName.someOtherPlugin]
 Action Groups
     None
 Control Pages
-    embedded script test | 113479333 | embedded script
-    Unit Test - Control Page  | 37036932 | built-in control
+    embedded script test | 113479333 | embedded script control Z-2
+    Unit Test - Control Page  | 37036932 | built-in control Z-4
 Devices
     Custom Formula Numeric (Temperature)  | 1622579693
     Custom Formula String (Humidity)  | 15875701
@@ -73,8 +73,8 @@ Actions that reference the plugin's ID in an embedded script.
 
 #### Control Pages
 This category lists all Control Page controls that reference plugin resources directly (like turning a plugin device on 
-or off), controls that use built-in controls to manage a plugin resource directly (like Client Action -> Popup UI Controls), 
-or Server actions that access plugin actions (like Server Action -> [Plugin Action]) including Server Actions that execute 
+or off), controls that use built-in controls to manage a plugin resource directly (like Client Action → Popup UI Controls), 
+or Server actions that access plugin actions (like Server Action → [Plugin Action]) including Server Actions that execute 
 embedded scripts. The Control Page output lists the control Z-Order number to help identify which control on the page 
 references the plugin id (where appropriate).
 
@@ -83,16 +83,16 @@ This category lists all Indigo devices that are "owned" by the plugin.
 
 #### Schedules
 This category lists all Schedules that reference the plugin's resources. It includes Actions that fire plugin actions 
-as well as Actions that reference the plugin's ID in an embedded script. It includes any conditions that reference a 
-plugin ID in the `If Python script returns True` field. It also includes Actions that fire plugin actions that fire
-plugin actions as well as Actions that reference the plugin's ID in an embedded script.
+as well as Actions that reference the plugin's ID in an embedded script. It also includes any conditions that reference 
+a plugin ID in the `If Python script returns True` field.
 
 #### Triggers
 This category lists all Triggers "owned" by the plugin. It includes any conditions that reference a plugin ID in the 
 `If Python script returns True` field.
 
 #### Trigger Actions
-This category lists all Indigo Triggers that are "owned" by the plugin.
+This category lists all actions in a trigger's action group that reference the plugin. It includes Actions that fire
+plugin actions as well as Actions that reference the plugin's ID in an embedded script.
 
 ### Descriptions
 #### Built-in Control
@@ -110,7 +110,7 @@ them, the report will show the number of references like this: `My Indigo Action
 
 #### Plugin Not Installed
 The report may find a plugin ID that's related to a plugin that's no longer installed on your server. It will be listed 
-as "Plugin Not Installed" followed by the plugin ID. This may be an indication of references that you can get rid of or 
+as "- plugin not installed -" followed by the plugin ID. This may be an indication of references that you can get rid of or 
 that the plugin has been removed, or moved to a place that Indigo can no longer see.
 
 ### Limitations
