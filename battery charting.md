@@ -17,10 +17,11 @@ parameters should be easy to spot (they're near the top of the code) and should 
 
 > [!NOTE]
 > There are two caution levels that can be configured that will change the bars for devices that meet the caution 
-> criteria. The first caution level is meant to be just that--a caution. The battery level is getting low. The second 
-> caution level is meant to be an alert that the battery will soon need to be replaced. The defaults for these levels 
-> are 10 percent and 5 percent, but you can change them to any value between 1-100 (a level of zero won't be charted.) 
-> There are also colors associated with the caution levels. The defaults are yellow for caution and red for critical.
+> criteria. `BATTERY_CAUTION_LEVEL` is meant to be just that--a caution. The battery level is getting low. 
+> `BATTERY_LOW_LEVEL` is meant to be an alert that the battery will soon need to be replaced. The defaults for these 
+> levels are 20 percent and 10 percent respectively, but you can change them to any value between 1-100 (a level of 
+> zero won't be charted.) There are also colors associated with the caution levels. The defaults are yellow for 
+> caution and red for critical.
  
 - *Colors*  
 Colors can be expressed using words or hex, and should be presented as strings.  For example, `'black'` and `'#000000'` 

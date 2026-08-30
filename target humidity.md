@@ -31,7 +31,7 @@ You will need to edit the following line to match the Indigo device ID of your c
 device's humidity level is not called `sensorValue` you will need to change the state name as well.
 
 ```python
-current_humidity = indigo.devices[281604201].states["sensorValue"]
+INDOOR_HUMIDITY_DEVICE_ID = 281604201  # indoor humidity sensor device
 ```
 
 ***Current Outdoor Temperature Source:***  
@@ -39,7 +39,7 @@ You will similarly need to edit the following line to match the Indigo ID and st
 source. I recommend the WUnderground family of plugins. The line should look something like this:
 
 ```python
-current_temperature = float(indigo.devices[1899035475].states["temp"])
+OUTDOOR_TEMP_DEVICE_ID = 1899035475  # outdoor temperature sensor device
 ``` 
 
 ***Current Humidity Variable***  
@@ -47,7 +47,7 @@ We save the current humidity level to an Indigo variable. Edit the following lin
 current humidity variable.
 
 ```python
-current_humidity_var = 950128135
+CURRENT_HUMIDITY_VAR = 950128135  # variable that mirrors the current indoor humidity reading
 ``` 
 
 ***Target Humidity Variable***  
@@ -55,7 +55,7 @@ Lastly, we save the target humidity into an Indigo variable. Edit the following 
 target humidity variable.
 
 ```python
-target_humidity_var_id = 187913970
+TARGET_HUMIDITY_VAR_ID = 187913970  # variable that stores the computed target indoor humidity
 ``` 
 
 ***Tying it all together***  

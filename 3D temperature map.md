@@ -6,9 +6,12 @@ There are two scripts (sample images are at the bottom of this page):
 Adapting either script to an Indigo environment will require a bit of revision.
 
 #### Important
-The scripts require a few additional libraries to work. The scripts require Python 3 and some form of video back-end (I 
-use ffmpeg). Because Indigo does not presently support Python 3, it is necessary to invoke the scripts using some means 
-other than a typical Python script. Accomplishing this is beyond the scope of this wiki. 
+These scripts are demonstrations of how to build the graphic, not ready-to-run Indigo integrations -- the room 
+coordinates and observation values are hardcoded placeholders standing in for whatever values you'd pull from Indigo 
+devices/variables, and neither script imports the `indigo` module. Wiring up live data, and running the script from 
+wherever you choose (a schedule, trigger, or an external process), is left to you. The scripts require a few 
+additional libraries to work (Matplotlib and NumPy), and some form of video back-end (I use ffmpeg) if you enable the 
+optional animation code.
 
 #### Providing data from Indigo to the script
 Getting data from Indigo to the scripts can be done in a variety of ways. I have included a reference to `sys.argv()`. 

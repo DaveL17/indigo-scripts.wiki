@@ -3,30 +3,25 @@ whose battery level is below a user-specified value.  You must provide the value
 in order to use the script.
 
 ```python
-target_level = int(indigo.variables[123].value)  # 123 = Indigo variable ID
+TARGET_LEVEL_VAR_ID = 123456  # variable that stores the target battery level (integer, 0-100)
+EMAIL_ADDRESS_VAR_ID = 654321  # variable that stores the notification email address
 
-# or
+target_level = int(indigo.variables[TARGET_LEVEL_VAR_ID].value)
+email_address = indigo.variables[EMAIL_ADDRESS_VAR_ID].value
+```
 
+Alternatively, you can hardcode the values directly instead of pulling them from Indigo variables:
+```python
 target_level = 5  # integer between 0-100
+email_address = "steve@apple.com"  # or email string
 ```
 
-and:
+The script then walks all devices and emails a summary of any that are at or below the target level:
 ```python
-email_address = indigo.variables[123].value  # 123 = Indigo variable ID
-
-# or
-
-email_address = "steve@apple.com"  #  or email string
-```
-
-So:
-```python
-target_level = int(indigo.variables[123].value)
-email_address = indigo.variables[123].value
 email_body = ""
 
-for dev in indigo.devices.itervalues():
-    if dev.batteryLevel:
+for dev in indigo.devices.iter():
+    if dev.batteryLevel is not None:
         if dev.batteryLevel <= target_level:
             email_body += f"{dev.name} battery level: {dev.batteryLevel}\n"
 

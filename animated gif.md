@@ -19,10 +19,15 @@ The script as presented is an example and will need to be updated for your parti
 that you can customize it, but these few things are of particular importance:
 
 - *working folder*  
-  The script default is the static image folder for Indigo 7. You should be able to use this out of the box or change 
-  it to any folder that Indigo can see. 
- 
-`work_fldr = "/Library/Application\ Support/Perceptive\ Automation/Indigo\ 7/IndigoWebServer/images/controls/static/"`
+  The script builds the working folder from Indigo's own install path plus a relative subfolder, so it doesn't need to 
+  hardcode where Indigo is installed. The default subfolder is Indigo's static image folder -- you should be able to 
+  use this out of the box or change it to any folder that Indigo can see. The base image the script annotates must 
+  already exist in this folder, named `bar.png`.
+
+```python
+IMAGES_FILE_PATH = "/Web Assets/images/controls/static/"
+work_fldr = indigo.server.getInstallFolderPath() + IMAGES_FILE_PATH
+```
 
 - *text list*  
   This is the most important bit. Change this list to include the sources for the text that you want for your graphic. 
